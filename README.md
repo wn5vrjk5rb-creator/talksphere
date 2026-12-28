@@ -16,6 +16,13 @@
 | 找老师 | https://talksphere.cn/find/ |
 | 关于我们 | https://talksphere.cn/about/ |
 | 联系方式 | https://talksphere.cn/contact/ |
+| 公众号「语界开口说」 | https://mp.weixin.qq.com/s/pXpMauJAO0_DrPNbwu91ng |
+
+## 公众号
+
+公众号「语界开口说」写开口这件事：为什么学了很久还是说不出、怎么找对练的人、发音和跟读怎么练，也会介绍语界的母语外教。
+
+首篇：学了很久还是开不了口，问题多半不在词汇量 —— https://mp.weixin.qq.com/s/pXpMauJAO0_DrPNbwu91ng
 
 ## 课程方向
 
